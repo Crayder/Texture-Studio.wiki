@@ -1,228 +1,228 @@
 # Maps
 
-    ## General
+## General
 
-        * ### loadmap
-        * ### renamemap
-        * ### deletemap
-        * ### newmap
-        * ### importmap
-        * ### export
-        * ### exportmap
-        * ### exportallmap
-        * ### mprop
+* ### loadmap
+* ### renamemap
+* ### deletemap
+* ### newmap
+* ### importmap
+* ### export
+* ### exportmap
+* ### exportallmap
+* ### mprop
 
 # Objects
 
-    ## General
+## General
 
-        * ### cobject
-        * ### dobject
-        * ### robject
-        * ### clone
-        * ### ogroup
-        * ### ogoto
-        * ### oswap
-        * ### osearch
-        * ### osearchex
-        * ### oprop
-        * ### note
-        * ### odd
+* ### cobject
+* ### dobject
+* ### robject
+* ### clone
+* ### ogroup
+* ### ogoto
+* ### oswap
+* ### osearch
+* ### osearchex
+* ### oprop
+* ### note
+* ### odd
 
 # Textures
 
-    ## General
+## General
 
-        * ### mtextures
-        * ### ttextures
-        * ### stexture
-        * ### mtset
-        * ### mtsetall
-        * ### mtreset
-        * ### mtcolor
-        * ### mtcolorall
-        * ### tsearch
-        * ### text
+* ### mtextures
+* ### ttextures
+* ### stexture
+* ### mtset
+* ### mtsetall
+* ### mtreset
+* ### mtcolor
+* ### mtcolorall
+* ### tsearch
+* ### text
 
-    ## Texture Buffer
+## Texture Buffer
 
-        * ### copy
-        * ### clear
-        * ### paste
+* ### copy
+* ### clear
+* ### paste
 
-    ## Texture Indexes
+## Texture Indexes
 
-        * ### settindex
-        * ### sindex
-        * ### rindex
+* ### settindex
+* ### sindex
+* ### rindex
 
-    ## Texture Themes
+## Texture Themes
 
-        * ### savetheme
-        * ### deletetheme
-        * ### loadtheme
+* ### savetheme
+* ### deletetheme
+* ### loadtheme
 
 # Movement
 
-    ## General
+## General
 
-        * ### editobject
-        * ### ox
-        * ### oy
-        * ### oz
-        * ### rx
-        * ### ry
-        * ### rz
-        * ### rotreset
+* ### editobject
+* ### ox
+* ### oy
+* ### oz
+* ### rx
+* ### ry
+* ### rz
+* ### rotreset
 
-    ## Delta Movement
+## Delta Movement
 
-        * ### dox
-        * ### doy
-        * ### doz
-        * ### drx
-        * ### dry
-        * ### drz
+* ### dox
+* ### doy
+* ### doz
+* ### drx
+* ### dry
+* ### drz
 
-    ## Pivot
+## Pivot
 
-        * ### pivot
-        * ### togpivot
+* ### pivot
+* ### togpivot
 
 # Selection
 
-    ## General
+## General
 
-        * ### sel
-        * ### csel
-        * ### lsel
-        * ### scsel
-        * ### dsel
-        * ### dcsel
+* ### sel
+* ### csel
+* ### lsel
+* ### scsel
+* ### dsel
+* ### dcsel
 
 # Groups
 
-    ## General
+## General
 
-        * ### obmedit
-        * ### setgroup
-        * ### selectgroup
-        * ### gselmodel
-        * ### gsel
-        * ### gadd
-        * ### grem
-        * ### gmtset
-        * ### gmtcolor
-        * ### gclear
-        * ### gclone
-        * ### gdelete
-        * ### gall
-        * ### gdd
-        * ### 0group
+* ### obmedit
+* ### setgroup
+* ### selectgroup
+* ### gselmodel
+* ### gsel
+* ### gadd
+* ### grem
+* ### gmtset
+* ### gmtcolor
+* ### gclear
+* ### gclone
+* ### gdelete
+* ### gall
+* ### gdd
+* ### 0group
 
-    ## Group Movement
+## Group Movement
 
-        * ### editgroup
-        * ### gox
-        * ### goy
-        * ### goz
-        * ### grx
-        * ### gry
-        * ### grz
-        * ### ginfront
-        * ### ginvert
+* ### editgroup
+* ### gox
+* ### goy
+* ### goz
+* ### grx
+* ### gry
+* ### grz
+* ### ginfront
+* ### ginvert
 
-    ## Group Prefabs
+## Group Prefabs
 
-        * ### gaexport
-        * ### gprefab
-        * ### prefabsetz
-        * ### prefab
+* ### gaexport
+* ### gprefab
+* ### prefabsetz
+* ### prefab
 
 # Buildings
 
-    ## General
+## General
 
-        * ### gtaobjects
-        * ### gtashow
-        * ### gtahide
-        * ### remobject
-        * ### rremobject
-        * ### swapbuilding
-        * ### clonebuilding
+* ### gtaobjects
+* ### gtashow
+* ### gtahide
+* ### remobject
+* ### rremobject
+* ### swapbuilding
+* ### clonebuilding
 
 # Vehicles
 
-    ## General
+## General
 
-        * ### tcar
-        * ### avmodcar
-        * ### avsetspawn
-        * ### avdeletecar
-        * ### avselectcar
-        * ### avnewcar
-        * ### avcarcolor
-        * ### avpaint
-        * ### avsiren
-        * ### avrespawn
-        * ### avsel
-        * ### avclonecar
-        * ### avexport
-        * ### avexportall
+* ### tcar
+* ### avmodcar
+* ### avsetspawn
+* ### avdeletecar
+* ### avselectcar
+* ### avnewcar
+* ### avcarcolor
+* ### avpaint
+* ### avsiren
+* ### avrespawn
+* ### avsel
+* ### avclonecar
+* ### avexport
+* ### avexportall
 
-    ## Vehicle Objects
+## Vehicle Objects
 
-        * ### avclone
-        * ### avattach
-        * ### avdetach
-        * ### avox
-        * ### avoy
-        * ### avoz
-        * ### avrx
-        * ### avry
-        * ### avrz
-        * ### avmirror
+* ### avclone
+* ### avattach
+* ### avdetach
+* ### avox
+* ### avoy
+* ### avoz
+* ### avrx
+* ### avry
+* ### avrz
+* ### avmirror
 
 # Binds
 
-    ## General
+## General
 
-        * ### runbind
-        * ### makebind
-        * ### bindeditor
+* ### runbind
+* ### makebind
+* ### bindeditor
 
 # Other
 
-    ## General
+## General
 
-        * ### hidetext3d
-        * ### showtext3d
-        * ### edittext3d
-        * ### minfo
-        * ### flymode
-        * ### fmspeed
-        * ### fmaccel
-        * ### fmtoggle
-        * ### thelp
-        * ### undo
-        * ### echo
-        * ### setspawn
-        * ### gotomap
-        * ### restrict
-        * ### unrestrict
-        * ### stopedit
+* ### hidetext3d
+* ### showtext3d
+* ### edittext3d
+* ### minfo
+* ### flymode
+* ### fmspeed
+* ### fmaccel
+* ### fmtoggle
+* ### thelp
+* ### undo
+* ### echo
+* ### setspawn
+* ### gotomap
+* ### restrict
+* ### unrestrict
+* ### stopedit
 
 # Mangle
 
-    ## Object
+## Object
 
-        * ### cobjectsets
-        * ### osets
+* ### cobjectsets
+* ### osets
 
-    ## Groups
+## Groups
 
-        * ### gsets
+* ### gsets
 
-    ## Group Prefabs
+## Group Prefabs
 
-        * ### prefabsets
+* ### prefabsets
