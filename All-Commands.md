@@ -1,7 +1,5 @@
 # Maps
 
-## General
-
 * ### loadmap
 * ### renamemap
 * ### deletemap
@@ -13,8 +11,6 @@
 * ### mprop
 
 # Objects
-
-## General
 
 * ### cobject
 * ### dobject
@@ -30,8 +26,6 @@
 * ### odd
 
 # Textures
-
-## General
 
 * ### mtextures
 * ### ttextures
@@ -64,8 +58,6 @@
 
 # Movement
 
-## General
-
 * ### editobject
 * ### ox
 * ### oy
@@ -91,8 +83,6 @@
 
 # Selection
 
-## General
-
 * ### sel
 * ### csel
 * ### lsel
@@ -101,8 +91,6 @@
 * ### dcsel
 
 # Groups
-
-## General
 
 * ### obmedit
 * ### setgroup
@@ -141,8 +129,6 @@
 
 # Buildings
 
-## General
-
 * ### gtaobjects
 * ### gtashow
 * ### gtahide
@@ -152,8 +138,6 @@
 * ### clonebuilding
 
 # Vehicles
-
-## General
 
 * ### tcar
 * ### avmodcar
@@ -185,15 +169,11 @@
 
 # Binds
 
-## General
-
 * ### runbind
 * ### makebind
 * ### bindeditor
 
 # Other
-
-## General
 
 * ### hidetext3d
 * ### showtext3d
