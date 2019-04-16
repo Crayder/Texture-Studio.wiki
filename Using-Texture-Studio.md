@@ -10,13 +10,13 @@ Texture Studio is a server script based map editor. It's not a separate program 
 
 Installing Texture Studio is very easy, just follow these simple steps:
 
-1. Download Texture Studio: https://github.com/Crayder/Texture-Studio. Extract it anywhere you want.
+1. Download Texture Studio from this repository. Extract it anywhere you want.
 
-2. Download samp-server.exe from the SA:MP website: http://www.sa-mp.com/download.php. Place it in the main Texture Studio directory.
+2. Download `samp-server.exe` from the [SA:MP website](http://www.sa-mp.com/download.php). Place it in the main Texture Studio directory.
 
-3. Run samp-server.exe. A command prompt window should appear, just let it run in the background.
+3. Run `samp-server.exe`. A command prompt window should appear, just let it run in the background.
 
-4. Open your SA:MP client and add a new server to your favorites - localhost:7777.
+4. Open your SA:MP client and add a new server to your favorites - `localhost:7777`.
 
 5. Connect to the server.
 
