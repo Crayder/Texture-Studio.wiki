@@ -57,15 +57,12 @@ TODO
     * Set the color, siren mode, tuning, and spawn position of vehicles.
     * Attach objects to a vehicle.
 
+## Commands
 
-## [Using Texture Studio](Using-Texture-Studio)
+Visit the [commands page](All-Commands) for a list of commands provided in Texture Studio, as well as syntax and use information for each.
 
-Visit this page for information regarding basic usage of Texture Studio.
+## Tutorials
 
-## [Command List](All-Commands)
+See [Using Texture Studio](Using-Texture-Studio) for a basic usage tutorial by Earl (of Red County Roleplay and SA-MP Discord). I've edited it a bit for clarification and simplicity, the original can be found [here](https://forum.redcountyrp.com/threads/texture-studio-guide.126089/).
 
-Visit the commands page for a list of commands provided in Texture Studio, as well as syntax and use information for each.
-
-## Examples
-
-See [Screenshots and Videos](Screenshots-and-Videos) for some tutorials and other great videos.
+See [Screenshots and Videos](Screenshots-and-Videos) for some tutorial videos and other media relating to Texture Studio.
