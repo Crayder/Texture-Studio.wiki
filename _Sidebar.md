@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-* [Features](Home#Features)
+* ## [Features](Home#Features)
 * ## [Basic Usage](Using-Texture-Studio)
     * [Installation](Using-Texture-Studio#Installation)
     * [Getting Started](Using-Texture-Studio#Starting-out)
