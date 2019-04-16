@@ -1,14 +1,12 @@
-# Welcome to the Texture Studio wiki!
-
-## What is a "Texture Studio"
+# What is a "Texture Studio"
 
 Texture Studio is an advanced, server-based map editor. You can use Texture Studio for practically any kind of SA-MP map. It has many features that allow you to create, texture, and modify SA-MP maps with ease.
 
-## Installation Process
+# Installation Process
 
 TODO
 
-## Features
+# Features
 
 ### Map Management
 
@@ -57,11 +55,11 @@ TODO
     * Set the color, siren mode, tuning, and spawn position of vehicles.
     * Attach objects to a vehicle.
 
-## Commands
+# Commands
 
 Visit the [commands page](All-Commands) for a list of commands provided in Texture Studio, as well as syntax and use information for each.
 
-## Tutorials
+# Tutorials
 
 See [Using Texture Studio](Using-Texture-Studio) for a basic usage tutorial by Earl (of Red County Roleplay and SA-MP Discord). I've edited it a bit for clarification and simplicity, the original can be found [here](https://forum.redcountyrp.com/threads/texture-studio-guide.126089/).
 
