@@ -41,7 +41,9 @@ All maps are created in the main world. If you're creating an exterior map - jus
 Object creation is really simple. You can do it in two ways:
 
 By using `/cobject [object ID]` (you can also find and create models using the `/osearch` command below), it will immediately create the object you want to create.
+
 By using `/osearch [text]`, which allows you to search for an object by its name. However, you have to remember that Rockstar went quite creative with object/texture names and some objects have weird names that don't really tell you what object they are (for example, all the Flint County ground objects are called "cunte_XYZ" and similar - because why not). Once you've found the object you were looking for you can click 'Create' to spawn it.
+
 Alternatively click [here](http://dev.prineside.com/gtasa_samp_model_id/) for a useful website with all GTA and SA:MP objects by Prineside of the SA-MP forum. This is useful when you need to search for objects via categories, as the website has categories (Texture Studio doesn't), or when you remember the ID of the object you want to create.
 
 After you've created an object it will automatically select itself so that you can edit it:
@@ -65,54 +67,60 @@ After you've created an object it will automatically select itself so that you c
 * `/oprop` - Brings up a window with details of your selected object.
 * `/bindeditor` and `/runbind` - This command lets you create a "bind" - a series of commands that will trigger together if you use `/runbind [bind ID]`. Useful for things that you use a lot, for example `/mtcolor 0 0xFFFFFFFF`.
 
+--------
+
 # Texturing an object
 
 Texturing an object is just as easy as creating it. All you need is a spawned (and selected) object and the internal ID of a texture. Unfortunately, for some reason Texture Studio doesn't use the same IDs as shown on the website above, but I'll explain how to easily get around that and still be able to find textures that way.
 
-`/mtextures` - Brings up a 3D menu of textured rectangles, which lets you preview the textures without applying them to objects. You can use numpad 4 and numpad 6 to change pages, and you go from texture to texture on the same page by holding your car entering key then pressing numpad 4 or 6. It will show the ID of your selected texture in the bottom right corner of your screen, you can use that ID to change an object's texture by using `/mtset`.
-`/tsearch [text]` - Lets you search for a texture by the name. This is just as tough as with searching for objects in some cases, some textures' names don't really make much sense and finding them can be a real pain in the butt. This opens the 3D menu (`/mtextures`) if it is not already open.  
-`/mtset [index] [internal texture ID]` - Sets a texture on your selected object. The index defines which part of an object will be textured. Let's take a TV object for example - the black case of it could be index 0, the screen - index 1, and the front pannel with buttons - index 2. You can either experiment with these and set you textures to the index you think you want to change, or you can use the following command to check it.
-`/sindex` - Temporarily changes the texture of your selected object to a plain green texture with numbers - letting you see which part of the object's texture is which index. With some objects it works better than with others, but it can be really handy at times. The temporary texture can be removed by either setting a proper texture to the object or by using /rindex.
-`/copy` and `/paste` - Can copy and paste the texture properties from one object to another. Could be useful in certain situations.
+* `/mtextures` - Brings up a 3D menu of textured rectangles, which lets you preview the textures without applying them to objects. You can use numpad 4 and numpad 6 to change pages, and you go from texture to texture on the same page by holding your car entering key then pressing numpad 4 or 6. It will show the ID of your selected texture in the bottom right corner of your screen, you can use that ID to change an object's texture by using `/mtset`.
+* `/tsearch [text]` - Lets you search for a texture by the name. This is just as tough as with searching for objects in some cases, some textures' names don't really make much sense and finding them can be a real pain in the butt. This opens the 3D menu (`/mtextures`) if it is not already open.  
+* `/mtset [index] [internal texture ID]` - Sets a texture on your selected object. The index defines which part of an object will be textured. Let's take a TV object for example - the black case of it could be index 0, the screen - index 1, and the front pannel with buttons - index 2. You can either experiment with these and set you textures to the index you think you want to change, or you can use the following command to check it.
+* `/sindex` - Temporarily changes the texture of your selected object to a plain green texture with numbers - letting you see which part of the object's texture is which index. With some objects it works better than with others, but it can be really handy at times. The temporary texture can be removed by either setting a proper texture to the object or by using /rindex.
+* `/copy` and `/paste` - Can copy and paste the texture properties from one object to another. Could be useful in certain situations.
 
 [Here](https://textures.xyin.ws/?page=textures&p=1&limit=100) is a website to view some of the textures from the game. After you find a texture you like on the website, you can copy its name then use `/tsearch [name]` to find its internal tstudio ID. And then you will be able to apply it to an object by using `/mtset`. For some, this may prove to be a quicker and more efficient way of finding textures.
 
 ### Some other useful texture related commands:
 
-`/mtsetall [index] [internal texture ID]` - Sets your texture to all objects with the same model ID (for example - it could texture all the identical wooden chairs you've spawned).
-`/mtcolor [index] [color]` - Applies a color onto the current texture of the selected object (so if you choose green - you'll make your object greenish, but not fully green). The index parameter has been explained earlier, color IDs are a bit complex though. Here's an example: `0xFF00CC00`. Let's explain it part by part now: `0x` is a part that you always add, no matter what color you chose. `FF` is the transparency, `AA` is the most transparent and FF is not transparent at all (please note transparency generates visual bugs if the original object isn't transparent from the beginning). And last but not least, `00CC00` is the color code, green in this case - these are normal RGB color codes, which you can find online or with any color picker. `/mtcolorall` can be used, similar as with `/mtsetall`, to apply a color to all objects with the same model ID.
-`/mtcolor 0 0xFFFFFFFF` - It's the same command as above, but this specific one serves a special purpose. `FFFFFF` is plain white - if you apply it to an object you won't color it in any way, but instead you will remove all shadows and lighting from it (also known as vertex colors). It can be really really useful for objects that are unnaturally bright, or shadowed in a really awkward way.
+* `/mtsetall [index] [internal texture ID]` - Sets your texture to all objects with the same model ID (for example - it could texture all the identical wooden chairs you've spawned).
+* `/mtcolor [index] [color]` - Applies a color onto the current texture of the selected object (so if you choose green - you'll make your object greenish, but not fully green). The index parameter has been explained earlier, color IDs are a bit complex though. Here's an example: `0xFF00CC00`. Let's explain it part by part now: `0x` is a part that you always add, no matter what color you chose. `FF` is the transparency, `AA` is the most transparent and FF is not transparent at all (please note transparency generates visual bugs if the original object isn't transparent from the beginning). And last but not least, `00CC00` is the color code, green in this case - these are normal RGB color codes, which you can find online or with any color picker. `/mtcolorall` can be used, similar as with `/mtsetall`, to apply a color to all objects with the same model ID.
+* `/mtcolor 0 0xFFFFFFFF` - It's the same command as above, but this specific one serves a special purpose. `FFFFFF` is plain white - if you apply it to an object you won't color it in any way, but instead you will remove all shadows and lighting from it (also known as vertex colors). It can be really really useful for objects that are unnaturally bright, or shadowed in a really awkward way.
 
 A useful tip for texturing objects is that pressing Alt while your texture browser is enabled (you have a texture's name and ID in bottom right corner) will set the selected texture to index 0 of the object you're currently editing. It can be really helpful when texturing walls and other objects that make use of only one texture.
+
+--------
 
 # Groups and prefabs
 
 Texture Studio allows you to bulk edit objects. This could be very useful if you're working on a creation that consists of multiple objects and you end up having to move it elsewhere, as well as in other situations involving many objects.
 
-`/gadd [ID]` - Lets you add an existing object to your group using its chronological mapped object ID (not the model ID), you can use /showtext3d to see the ID of the object.
-`/gadd [ID 1] [ID 2]` - Same as above, but allows adding a range of objects.
-`/grem [ID]` - Can be used to remove an object from the group (not from the map).
-`/grem [ID 1] [ID 2]` - Same as above, but allows removing a range of objects.
-`/gox`, `/goy`, `/goz` - Commands used to move the whole group on each axis.
-`/grx`, `/gry`, `/grz` - Commands used to rotate the whole group on each axis.
-`/editgroup` - This command will trigger the SAMP object editing interface, but in this case it will work a bit differently - the movement will no longer be as smooth as it was with single objects, and you won't be able to accurately position the new group. It's best to move the group to its rough new position using this command, then use `/gox`, `/goy` and `/gox` to position it exactly where it needs to be.
-`/gmtset`, `/gmtcolor` - Similar as with texturing and coloring a single object, these commands let you texture and color a whole group.
-`/gclear` - Deselects all the objects you had selected.
-`/gclone` - Clones all the selected objects. Similar as with cloning single objects, the whole new group will now be automatically selected, and you will be able to move and edit it using the group editing commands.
-`/gdelete` - Deletes all the objects that are a part of your selected group.
+* `/gadd [ID]` - Lets you add an existing object to your group using its chronological mapped object ID (not the model ID), you can use /showtext3d to see the ID of the object.
+* `/gadd [ID 1] [ID 2]` - Same as above, but allows adding a range of objects.
+* `/grem [ID]` - Can be used to remove an object from the group (not from the map).
+* `/grem [ID 1] [ID 2]` - Same as above, but allows removing a range of objects.
+* `/gox`, `/goy`, `/goz` - Commands used to move the whole group on each axis.
+* `/grx`, `/gry`, `/grz` - Commands used to rotate the whole group on each axis.
+* `/editgroup` - This command will trigger the SAMP object editing interface, but in this case it will work a bit differently - the movement will no longer be as smooth as it was with single objects, and you won't be able to accurately position the new group. It's best to move the group to its rough new position using this command, then use `/gox`, `/goy` and `/gox` to position it exactly where it needs to be.
+* `/gmtset`, `/gmtcolor` - Similar as with texturing and coloring a single object, these commands let you texture and color a whole group.
+* `/gclear` - Deselects all the objects you had selected.
+* `/gclone` - Clones all the selected objects. Similar as with cloning single objects, the whole new group will now be automatically selected, and you will be able to move and edit it using the group editing commands.
+* `/gdelete` - Deletes all the objects that are a part of your selected group.
 
 Additionally, there's the abillity to save your group for future use, in case you need to work with multiple groups and don't want to manually reselect all the objects every time:
 
-`/setgroup [new group ID]` - Once you have a group selected, you can use this command to assign a group ID to the group. It will then be saved and you'll be able to `/gclear` without worrying about losing the group.
-`/selectgroup [existing group ID]` - Lets you select a group that you've saved previously using the ID you assigned to it. Remember to not have any grouped objects before using this command unless you want to lose your current selection.
+* `/setgroup [new group ID]` - Once you have a group selected, you can use this command to assign a group ID to the group. It will then be saved and you'll be able to `/gclear` without worrying about losing the group.
+* `/selectgroup [existing group ID]` - Lets you select a group that you've saved previously using the ID you assigned to it. Remember to not have any grouped objects before using this command unless you want to lose your current selection.
 
 Another very useful feature of Texture Studio is the abillity to create prefabs - special groups of objects, saved as separate files within the Texture Studio directory. Once you save a prefab, you will be able to use it in any map of yours - it's basically like the setgroup feature, but it works across all maps and lets you send your groups to other mappers, in case they need to use them. Perhaps you've been too lazy to recreate the same PC + keyboard + screen + mousepad + mouse layout every time you're creating an office desk? Just create a prefab with those objects, and all you will then have to do will be positioning the prefab properly.
 
-`/gprefab` - This command can be used to save a group as a prefab. You will need to have a group selected in order to use it. You will be prompted to set a name to your prefab, which will later be used to spawn the prefab.
-`/prefab` - Using this command without a parameter brings up a list of all the prefabs you've saved, aka all prefabs that can be found in the `/Scriptfiles/tstudio/PreFabs` directory.
-`/prefab [prefab name]` - Allows you to spawn a prefab you've created. It will appear as a new group which will automatically be selected, so you will be able to edit it using the regular group editing commands.
+* `/gprefab` - This command can be used to save a group as a prefab. You will need to have a group selected in order to use it. You will be prompted to set a name to your prefab, which will later be used to spawn the prefab.
+* `/prefab` - Using this command without a parameter brings up a list of all the prefabs you've saved, aka all prefabs that can be found in the `/Scriptfiles/tstudio/PreFabs` directory.
+* `/prefab [prefab name]` - Allows you to spawn a prefab you've created. It will appear as a new group which will automatically be selected, so you will be able to edit it using the regular group editing commands.
 
-And last but not least - there is also the abillity to move your map as a whole - you can do so by using `/dox`, `/doy` and `/doz`. Note that this might cause some lag if you're moving a large amount of objects and your PC isn't the best.
+* And last but not least - there is also the abillity to move your map as a whole - you can do so by using `/dox`, `/doy` and `/doz`. Note that this might cause some lag if you're moving a large amount of objects and your PC isn't the best.
+
+--------
 
 # Adding custom text
 
@@ -126,6 +134,8 @@ Remember not to use the font called Engravers, as it won't appear properly for p
 
 Font color uses RGB values with a transparency parameter (ARGB), an useful chart for them can be found over here. Align the text to the center of your object, it will make placement easier. And that's basically all there is to it, position your text as you want it and you're good to go.
 
+--------
+
 # The user interface
 
 Texture Studio has an actual UI, which can be enabled by pressing Sprint while in the flymode or the No ('N') key while not in flymode. It has almost all the options available to you via commands, but some features are actually easier to use via the UI - and some are possible only via the UI.
@@ -133,6 +143,8 @@ Texture Studio has an actual UI, which can be enabled by pressing Sprint while i
 For example, a useful thing about the UI is the abillity to add colors to objects without the need of using a color code. You can do that by going to the object texture editing settings, which will make three rows of coloured buttons appear on the left side of your screen - click the middle one and you'll have the abillity to edit colors. It will also allow you to reset a color you've applied to an object (be it through the interface or through `/mtcolor`).
 
 It really depends on how one likes to work. Some prefer commands and some prefer buttons, Texture Studio can satisfy both.
+
+--------
 
 # Other features
 
@@ -145,6 +157,8 @@ Remember that Texture Studio offers multiple other features and commands that ar
     - Removing, cloning original map objects
     - Flymode adjustment commands
     - `/obmedit`
+
+--------
 
 # General mapping tips and advices
 
