@@ -2,6 +2,8 @@ This entire page is based on a thread by Earl of Red County Roleplay and the SA-
 
 --------
 
+[screenshot](http://i.imgur.com/o88RsPo.jpg)
+
 Texture Studio's name could suggest that it's a tool used for texturing already created maps, however it does a great job at creating maps from scratch. It has all the vital features needed for mapping and is a great replacement for the tool that most mappers have been using before - SA:MP Map Construction. It works in a much different fashion and it might take a while for you to get used to it if you've been using Map Construction before, but I can assure you that it's worth it. Mark my words!
 
 # Installation
@@ -181,3 +183,10 @@ Here's a list of random things that could prove useful to you and help you perfe
 - Experiments! The fact that the game provides an object doesn't force you to use it in the way the devs intented to use it - and sometimes sticking half of it into a nearby wall can make a huge difference, and will also look fancy as people won't be like "Oh it's the same object all over again, I'm tired of it, blarghblbl". Texturing an object to something completely unrelated to its purpose (or even giving it an invisible texture) can also do wonders.
 - If you're mapping an exterior, remember that every object you place increases the amount of lag that people with bad PCs will get when entering the area. However, if you're mapping an interior - feel free to go wild and map as many details as you want! Up to 2000 objects that is, because that's how many objects SA:MP can stream to a client at the same time. If your map needs to use more objects - you'll have to split it into two parts (which will later be connected with /enter points).
 - The SA:MP walls are really awesome, that's for sure. However, most people have already seen every possible combination that can be created with the textures they have. That's why using custom textures is very important, even if you think that the original texture of a wall fits the map. Custom textures are mandatory if you want to have your map implemented into RC:RP.
+
+# Some random screenshots
+
+[screenshot](http://i.imgur.com/gUD8R42.jpg)
+[screenshot](http://i.imgur.com/aUY1uHB.png)
+[screenshot](http://i.imgur.com/yi1dUhW.jpg)
+[screenshot](http://i.imgur.com/ADPpeh4.jpg)
