@@ -1,4 +1,4 @@
-(TODO)
+(TODO - Params and Descriptions for each, Examples for some like /gadd with ranges)
 
 # Maps
 
