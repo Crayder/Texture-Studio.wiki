@@ -1,3 +1,5 @@
+(TODO)
+
 # Maps
 
 * **loadmap**
@@ -213,6 +215,8 @@
 --------
 
 # Mangle
+
+(You must enable the `COMPILE_MANGLE` compiler option in `tstudio.pwn` for the following to work.)
 
 ### Object
 
