@@ -2,10 +2,6 @@
 
 Texture Studio is an advanced, server-based map editor. You can use Texture Studio for practically any kind of SA-MP map. It has many features that allow you to create, texture, and modify SA-MP maps with ease.
 
-# Installation Process
-
-TODO
-
 # Features
 
 ### Map Management
@@ -61,6 +57,6 @@ Visit the [commands page](All-Commands) for a list of commands provided in Textu
 
 # Tutorials
 
-See [Using Texture Studio](Using-Texture-Studio) for a basic usage tutorial by Earl (of Red County Roleplay and SA-MP Discord). I've edited it a bit for clarification and simplicity, the original can be found [here](https://forum.redcountyrp.com/threads/texture-studio-guide.126089/).
+See [Using Texture Studio](Using-Texture-Studio) for a basic usage tutorial by Earl (of Red County Roleplay and SA-MP Discord). It includes information for installation as well. I've edited it a bit for clarification and simplicity, the original can be found [here](https://forum.redcountyrp.com/threads/texture-studio-guide.126089/).
 
 See [Screenshots and Videos](Screenshots-and-Videos) for some tutorial videos and other media relating to Texture Studio.
