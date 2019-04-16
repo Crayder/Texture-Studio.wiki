@@ -59,6 +59,10 @@ Texture Studio is an advanced, server-based map editor. You can use Texture Stud
 
 Visit the [commands page](All-Commands) for a list of commands provided in Texture Studio, as well as syntax and use information for each.
 
+# Key Combinations
+
+(TODO)
+
 # Tutorials
 
 See [Using Texture Studio](Using-Texture-Studio) for a basic usage tutorial by Earl (of Red County Roleplay and SA-MP Discord). It includes information for installation as well. I've edited it a bit for clarification and simplicity, the original can be found [here](https://forum.redcountyrp.com/threads/texture-studio-guide.126089/).
