@@ -1,4 +1,5 @@
 ## [Home](Home)
+    * [Features](Home#Features)
 
 * ## [Basic Usage](Using-Texture-Studio)
     * [Installation](Using-Texture-Studio#Installation)
