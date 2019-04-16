@@ -2,7 +2,7 @@ This entire page is based on a thread by Earl of Red County Roleplay and the SA-
 
 --------
 
-[screenshot](http://i.imgur.com/o88RsPo.jpg)
+![screenshot](http://i.imgur.com/o88RsPo.jpg)
 
 Texture Studio's name could suggest that it's a tool used for texturing already created maps, however it does a great job at creating maps from scratch. It has all the vital features needed for mapping and is a great replacement for the tool that most mappers have been using before - SA:MP Map Construction. It works in a much different fashion and it might take a while for you to get used to it if you've been using Map Construction before, but I can assure you that it's worth it. Mark my words!
 
@@ -186,7 +186,7 @@ Here's a list of random things that could prove useful to you and help you perfe
 
 # Some random screenshots
 
-[screenshot](http://i.imgur.com/gUD8R42.jpg)
-[screenshot](http://i.imgur.com/aUY1uHB.png)
-[screenshot](http://i.imgur.com/yi1dUhW.jpg)
-[screenshot](http://i.imgur.com/ADPpeh4.jpg)
+![screenshot](http://i.imgur.com/gUD8R42.jpg)
+![screenshot](http://i.imgur.com/aUY1uHB.png)
+![screenshot](http://i.imgur.com/yi1dUhW.jpg)
+![screenshot](http://i.imgur.com/ADPpeh4.jpg)
