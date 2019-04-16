@@ -2,6 +2,8 @@
 
 Texture Studio is an advanced, server-based map editor. You can use Texture Studio for practically any kind of SA-MP map. It has many features that allow you to create, texture, and modify SA-MP maps with ease.
 
+--------
+
 # Features
 
 ### Map Management
@@ -50,6 +52,8 @@ Texture Studio is an advanced, server-based map editor. You can use Texture Stud
     * Add vehicles to a map.
     * Set the color, siren mode, tuning, and spawn position of vehicles.
     * Attach objects to a vehicle.
+
+--------
 
 # Commands
 

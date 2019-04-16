@@ -10,6 +10,8 @@
 * **exportallmap**
 * **mprop**
 
+--------
+
 # Objects
 
 * **cobject**
@@ -25,6 +27,8 @@
 * **note**
 * **odd**
 
+--------
+
 # Textures
 
 * **mtextures**
@@ -38,23 +42,25 @@
 * **tsearch**
 * **text**
 
-### Texture Buffer
+### Buffer
 
 * **copy**
 * **clear**
 * **paste**
 
-### Texture Indexes
+### Indexes
 
 * **settindex**
 * **sindex**
 * **rindex**
 
-### Texture Themes
+### Themes
 
 * **savetheme**
 * **deletetheme**
 * **loadtheme**
+
+--------
 
 # Movement
 
@@ -67,7 +73,7 @@
 * **rz**
 * **rotreset**
 
-### Delta Movement
+### Delta (whole map movement)
 
 * **dox**
 * **doy**
@@ -76,10 +82,12 @@
 * **dry**
 * **drz**
 
-### Pivot
+### Pivot (move around a point)
 
 * **pivot**
 * **togpivot**
+
+--------
 
 # Selection
 
@@ -89,6 +97,8 @@
 * **scsel**
 * **dsel**
 * **dcsel**
+
+--------
 
 # Groups
 
@@ -108,7 +118,7 @@
 * **gdd**
 * **0group**
 
-### Group Movement
+### Movement
 
 * **editgroup**
 * **gox**
@@ -120,12 +130,14 @@
 * **ginfront**
 * **ginvert**
 
-### Group Prefabs
+### Prefabs
 
 * **gaexport**
 * **gprefab**
 * **prefabsetz**
 * **prefab**
+
+--------
 
 # Buildings
 
@@ -136,6 +148,8 @@
 * **rremobject**
 * **swapbuilding**
 * **clonebuilding**
+
+--------
 
 # Vehicles
 
@@ -154,7 +168,7 @@
 * **avexport**
 * **avexportall**
 
-### Vehicle Objects
+### Objects
 
 * **avclone**
 * **avattach**
@@ -167,11 +181,15 @@
 * **avrz**
 * **avmirror**
 
+--------
+
 # Binds
 
 * **runbind**
 * **makebind**
 * **bindeditor**
+
+--------
 
 # Other
 
@@ -191,6 +209,8 @@
 * **restrict**
 * **unrestrict**
 * **stopedit**
+
+--------
 
 # Mangle
 
