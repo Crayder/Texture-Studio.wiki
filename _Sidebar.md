@@ -9,5 +9,7 @@
     * [Adding Text](Using-Texture-Studio#Adding-custom-text)
     * [User Interface](Using-Texture-Studio#The-user-interface)
     * [Tips and Advice](Using-Texture-Studio#General-mapping-tips-and-advices)
+* ## Advanced Usage
+    * (TODO)
 * ## [Command List](All-Commands)
-* ## [Tutorials and Examples (todo)](Screenshots-and-Videos)
+* ## [Media](Screenshots-and-Videos)
